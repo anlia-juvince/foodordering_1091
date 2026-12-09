@@ -1,1 +1,3 @@
-# foodordering_1091
+Traditional food ordering methods often require customers to visit restaurants or contact them through phone calls. These methods can be time-consuming and may cause problems such as incorrect orders, limited food information, payment difficulties, and a lack of delivery tracking. Restaurant owners may also face difficulties managing orders, updating food menus, monitoring sales, and coordinating deliveries.
+
+To overcome these challenges, provides a centralized online platform that connects customers, restaurant owners, administrators, and delivery partners. It simplifies food ordering, restaurant management, payment processing, and delivery coordination through a single system.
